@@ -1,14 +1,17 @@
 # Version 1.0 Specification
 
-* Header
- * Navigation
-* Footer
- * Contact
-* Pages
- * Landing
-  * Splash
-  * Blurb
-  * News
+> Header
+>> Navigation
+> Footer
+>> Contact
+> Pages
+>> Landing
+
+>>> Splash
+
+>>> Blurb
+
+>>> News
  * About
  * Directory
   * Data Model
