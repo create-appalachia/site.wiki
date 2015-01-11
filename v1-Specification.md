@@ -1,31 +1,11 @@
 # Version 1.0 Specification
 
-> Header
->> Navigation
-> Footer
->> Contact
-> Pages
->> Landing
-
->>> Splash
-
->>> Blurb
-
->>> News
+* Header
+ * Navigation
+* Footer
+ * Contact
+* Pages
+ * [Landing](https://github.com/create-appalachia/create-appalachia.github.io)
  * About
- * Directory
-  * Data Model
-   * Name
-   * Address
-   * E-Mail
-   * Phone
-   * Sites
-   * Files
-   * Skills
-    * Painter
-    * Writer
-    * Musician
-    * Dancer
-    * Product Designer
-    * Graphic Designer
- * Shop
+ * [Directory](https://github.com/create-appalachia/directory/)
+ * [Shop](https://github.com/spree/spree/)
